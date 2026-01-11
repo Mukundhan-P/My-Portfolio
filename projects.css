@@ -1,0 +1,120 @@
+.header {
+    position: fixed;
+    top: 0%;
+    left: 0%;
+    width: 80%;
+    padding: 35px 10%;
+    background: rgba(0, 0, 0, 0.801);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 25px;
+    color: white;
+    font-weight: 600;
+    letter-spacing: 10px;
+}
+
+.logo:hover {
+    cursor: pointer;
+}
+
+.navbar a {
+    font-size: 18px;
+    color: white;
+    font-weight: 500;
+    margin: 20px;
+    border-bottom: 3px solid transparent;
+    transition: 0.3s ease;
+}
+
+.navbar a:hover {
+    text-decoration: underline;
+    color: orangered;
+}
+
+.projects-table {
+    margin-top: 150px;
+    width: 100%;
+
+}
+
+thead {
+    background-color: aqua;
+}
+
+th,
+td {
+    padding: 30px;
+    font-size: 20px;
+}
+.navbar-toggle-menu{
+    display: none;
+}
+
+@media (max-width: 768px) {
+
+    .projects-table thead,
+    th,
+    td,
+    tr {
+        display: block;
+    }
+
+    .projects-table tr {
+        margin-bottom: 15px;
+        border: 1px solid;
+        padding: 10px;
+    }
+
+    .projects-table td {
+        text-align: center;
+        padding-left: 20%;
+
+    }
+
+    .navbar-toggle-menu {
+        display: block;
+    }
+
+    .navbar {
+        display: none;
+    }
+
+    .sidenav-bar {
+        display: block;
+    }
+
+
+
+
+}
+
+
+
+
+.sidenav-bar {
+    padding: 20px;
+    top: 100px;
+    width: 50%;
+    background-color: black;
+    height: 100%;
+    position: fixed;
+    color: white;
+}
+
+.side-navbar-link {
+    margin-bottom: 30px;
+}
+
+.side-navbar-links a {
+    text-decoration: none;
+    color: white;
+}
+
+.sidenav-bar {
+    display: none;
+}

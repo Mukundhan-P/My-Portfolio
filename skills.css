@@ -1,0 +1,118 @@
+* {
+    margin: 0%;
+    padding: 0%;
+}
+body{
+    background-color: aqua;
+}
+
+.header {
+    position: fixed;
+    top: 0%;
+    left: 0%;
+    width: 80%;
+    padding: 35px 10%;
+    background: rgba(0, 0, 0, 0.801);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 25px;
+    color: white;
+    font-weight: 600;
+    letter-spacing: 10px;
+}
+
+.logo:hover {
+    cursor: pointer;
+}
+
+.navbar a {
+    font-size: 18px;
+    color: white;
+    font-weight: 500;
+    margin: 20px;
+    border-bottom: 3px solid transparent;
+    transition: 0.3s ease;
+}
+
+.navbar a:hover {
+    text-decoration: underline;
+    color: orangered;
+}
+
+.navbar-toggle-menu{
+    display: none;
+}
+
+.sidenav-bar {
+    padding: 20px;
+    top: 100px;
+    width: 50%;
+    background-color: black;
+    height: 100%;
+    position: fixed;
+    color: white;
+}
+
+.side-navbar-link {
+    margin-bottom: 30px;
+}
+
+.side-navbar-links a {
+    text-decoration: none;
+    color: white;
+}
+
+.sidenav-bar {
+    display: none;
+}
+
+.container {
+    background-color: aqua;
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    margin-top: 150px;
+}
+
+.skills {
+    background-color: white;
+    width: 300px;
+    height: 400px;
+    padding: 30px;
+    line-height: 50px;
+    border-radius: 20px;
+}
+
+ul {
+    list-style: none;
+    font-size: 20px;
+    padding: 20px;
+}
+
+h2 {
+    text-decoration: underline;
+    color: crimson;
+}
+
+@media (max-width: 768px){
+    .container{
+        flex-direction: column;
+        margin-left: 60px;
+    }
+    .navbar-toggle-menu {
+        display: block;
+    }
+
+    .navbar {
+        display: none;
+    }
+
+    .sidenav-bar {
+        display: block;
+    }
+}
